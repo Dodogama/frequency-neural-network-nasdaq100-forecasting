@@ -1,0 +1,5 @@
+outs:
+- md5: c7d12e015ae18a594593539c273c7927
+  size: 2051890
+  hash: md5
+  path: nasdaq100_close.csv
